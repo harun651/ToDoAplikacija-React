@@ -1,0 +1,228 @@
+.container {
+  max-width: 800px;
+  margin: 60px auto;
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  transition: background-color 0.3s ease;
+}
+
+h2 {
+  text-align: center;
+  margin-bottom: 20px;
+  font-size: 28px;
+}
+
+.container.svi {
+  background: linear-gradient(to right, #fffbea, #fff5cc);
+  color: #665c00;
+}
+
+.container.zavrseni {
+  background: linear-gradient(to right, #e6ffed, #ccffe0);
+  color: #155724;
+}
+
+.container.nezavrseni {
+  background: linear-gradient(to right, #ffe6e6, #ffcccc);
+  color: #721c24;
+}
+
+.input-section {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+input[type="text"] {
+  flex: 1;
+  padding: 12px;
+  border-radius: 8px;
+  font-size: 16px;
+  border: 1px solid transparent;
+  transition: border-color 0.2s;
+}
+
+.container.svi input[type="text"] {
+  background-color: #fffde6;
+  border-color: #e0c200;
+}
+
+.container.zavrseni input[type="text"] {
+  background-color: #eafff0;
+  border-color: #28a745;
+}
+
+.container.nezavrseni input[type="text"] {
+  background-color: #fff0f0;
+  border-color: #dc3545;
+}
+
+input[type="text"]:focus {
+  outline: none;
+}
+
+.container.svi input[type="text"]:focus {
+  border-color: #d4af00;
+}
+
+.container.zavrseni input[type="text"]:focus {
+  border-color: #218838;
+}
+
+.container.nezavrseni input[type="text"]:focus {
+  border-color: #c82333;
+}
+
+button {
+  padding: 12px 18px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: background-color 0.2s ease, transform 0.1s ease;
+}
+
+.container.svi button {
+  background-color: #ffd700;
+  color: #333;
+}
+
+.container.zavrseni button {
+  background-color: #28a745;
+  color: white;
+}
+
+.container.nezavrseni button {
+  background-color: #dc3545;
+  color: white;
+}
+
+button:hover {
+  transform: scale(1.05);
+}
+
+.container.svi button:hover {
+  background-color: #ffcc00;
+}
+
+.container.zavrseni button:hover {
+  background-color: #218838;
+}
+
+.container.nezavrseni button:hover {
+  background-color: #c82333;
+}
+
+.filter-dugmad {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.filter-dugmad button {
+  padding: 8px 14px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: all 0.2s ease;
+}
+
+.filter-dugmad button.svi {
+  background-color: #fff5cc;
+  color: #333;
+}
+
+.filter-dugmad button.zavrseni {
+  background-color: #d4f5e3;
+  color: #155724;
+}
+
+.filter-dugmad button.nezavrseni {
+  background-color: #ffd6d6;
+  color: #721c24;
+}
+
+.filter-dugmad button.active.svi {
+  background-color: #ffd700;
+  color: #333;
+}
+
+.filter-dugmad button.active.zavrseni {
+  background-color: #28a745;
+  color: white;
+}
+
+.filter-dugmad button.active.nezavrseni {
+  background-color: #dc3545;
+  color: white;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+}
+
+li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 16px;
+  margin-top: 12px;
+  border-radius: 8px;
+  box-shadow: 0 3px 6px rgba(0, 0, 0, 0.05);
+  transition: transform 0.2s;
+}
+
+.container.svi li {
+  background-color: #fff8cc;
+}
+
+.container.zavrseni li {
+  background-color: #d4f5e3;
+}
+
+.container.nezavrseni li {
+  background-color: #ffe0e0;
+}
+
+li:hover {
+  transform: translateX(5px);
+}
+
+li span {
+  cursor: pointer;
+  font-size: 16px;
+  word-wrap: break-word;
+  overflow-wrap: break-word;
+  white-space: normal;
+  flex: 1;
+  margin-right: 10px;
+}
+
+li span.done {
+  text-decoration: line-through;
+  opacity: 0.6;
+}
+
+@media (max-width: 500px) {
+  .container {
+    padding: 20px;
+  }
+
+  h2 {
+    font-size: 24px;
+  }
+
+  input[type="text"] {
+    font-size: 14px;
+  }
+
+  button {
+    padding: 10px;
+    font-size: 14px;
+  }
+}
